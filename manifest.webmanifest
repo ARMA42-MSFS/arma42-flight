@@ -1,7 +1,7 @@
 {
-  "name": "ArMa42 Flight V3.0.8",
+  "name": "ArMa42 Flight V3.1 AeroGlass",
   "short_name": "ArMa42",
-  "description": "Merged visual uplift with full Preparation-Takeoff-Landing workflow",
+  "description": "AeroGlass design matching the approved visual mockup",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
