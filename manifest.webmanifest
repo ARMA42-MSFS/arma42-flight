@@ -1,12 +1,12 @@
 {
-  "name": "ArMa42 Flight V4.0.3 Mission Control 3D",
+  "name": "ArMa42 Flight V4.1 Pilot Dossier",
   "short_name": "ArMa42",
-  "description": "UTC briefing and streamlined flight workflow without mission generator",
+  "description": "Pilot-centered Mission Control with expanded service record",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#020a11",
-  "theme_color": "#020a11",
+  "background_color": "#080d09",
+  "theme_color": "#20291b",
   "orientation": "portrait-primary",
   "icons": [
     {

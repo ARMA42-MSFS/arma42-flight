@@ -1,0 +1,54 @@
+{
+  "index.html": {
+    "sha256": "a1f4caa1194ed5ebe8e81a6068ff5da6ead221242f1f1bb3123705a688de9682",
+    "bytes": 77457
+  },
+  "sw.js": {
+    "sha256": "fd09c7758fa8b875e88d102c2a48298eb7c7dddcc2c649ee598170e501421a4e",
+    "bytes": 848
+  },
+  "manifest.webmanifest": {
+    "sha256": "a1e41e9664e983aeb19e617e29975649efcdfa511277bab885cfdb3ea5a08f72",
+    "bytes": 598
+  },
+  "arma42_hero.png": {
+    "sha256": "3fb5e812cdd6f1cf9726c922800a25b65928e38029a7b5f19e40579c63971c21",
+    "bytes": 2688641
+  },
+  "bg_plan.jpg": {
+    "sha256": "d88c52f84888ea39cb60d7b4363e1edd1e18bf42df2c9233ae03446356a4bef1",
+    "bytes": 89077
+  },
+  "bg_active.jpg": {
+    "sha256": "86e86c2df81ef3b2482619bb632242d435a362f3bd71d7c63bac0322cbd7806d",
+    "bytes": 76639
+  },
+  "bg_career.jpg": {
+    "sha256": "6454081e91fa07f75e2beb7b8089829491f9190bc321e85df5c6663d36905628",
+    "bytes": 74672
+  },
+  "bg_log.jpg": {
+    "sha256": "0caa082b8014a9cb3fa88fd20a6b270548e5ba50e7b4b93e018451c60c655d7a",
+    "bytes": 82260
+  },
+  "bg_settings.jpg": {
+    "sha256": "1f1f54e213b6b60acd480f379c7c7f8e5db966778562a26fe8cf0aee4b84fae2",
+    "bytes": 67973
+  },
+  "bg_stats.jpg": {
+    "sha256": "b04e54d3798b0a05ac1125437fea25bb16564643d825831cff4979e4e7133652",
+    "bytes": 84567
+  },
+  "icon-192.png": {
+    "sha256": "3190c78800ef64cbf9c5373fe8317b5bd653886850c34d9099cb2314ab07b7ed",
+    "bytes": 76750
+  },
+  "icon-512.png": {
+    "sha256": "76e4cc4b4fb831e854ac668e687ba494bf058751df6fa510e98fce304b036d40",
+    "bytes": 436809
+  },
+  "README_V4_1.md": {
+    "sha256": "c8b72058a54d037502e7b1b7e3f54487d46c998fae44b4162a5ea4917b9e61f7",
+    "bytes": 321
+  }
+}
