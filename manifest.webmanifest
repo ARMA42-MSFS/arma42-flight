@@ -1,7 +1,7 @@
 {
-  "name": "ArMa42 Flight V4.1.1 Unified Pilot Dossier",
+  "name": "ArMa42 Flight V4.2 Service Record",
   "short_name": "ArMa42",
-  "description": "Pilot Dossier visual language applied across Briefing, Fly, Logbook and Career",
+  "description": "Expanded promotion ladder, award system, Hangar 2.0 and centered landing rating",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
