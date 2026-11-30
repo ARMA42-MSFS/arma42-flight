@@ -1,7 +1,7 @@
 {
-  "name": "ArMa42 Flight V4.1 Pilot Dossier",
+  "name": "ArMa42 Flight V4.1.1 Unified Pilot Dossier",
   "short_name": "ArMa42",
-  "description": "Pilot-centered Mission Control with expanded service record",
+  "description": "Pilot Dossier visual language applied across Briefing, Fly, Logbook and Career",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
