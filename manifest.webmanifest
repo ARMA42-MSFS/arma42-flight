@@ -1,7 +1,7 @@
 {
-  "name": "ArMa42 Flight V3.0.6",
+  "name": "ArMa42 Flight V3.0.8",
   "short_name": "ArMa42",
-  "description": "V3.0.6 – career cleanup and corrected version display",
+  "description": "Merged visual uplift with full Preparation-Takeoff-Landing workflow",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
