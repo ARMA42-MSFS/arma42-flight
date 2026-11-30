@@ -1,12 +1,12 @@
 {
-  "name": "ArMa42 Flight V4.2 Service Record",
+  "name": "ArMa42 Flight V4.2.1 Luftwaffe Blue",
   "short_name": "ArMa42",
-  "description": "Expanded promotion ladder, award system, Hangar 2.0 and centered landing rating",
+  "description": "Luftwaffe blue and ice-cyan accent theme",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#080d09",
-  "theme_color": "#20291b",
+  "background_color": "#07131f",
+  "theme_color": "#0b2134",
   "orientation": "portrait-primary",
   "icons": [
     {
