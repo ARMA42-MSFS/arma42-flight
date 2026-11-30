@@ -1,7 +1,7 @@
 {
-  "name": "ArMa42 Flight V3.2.1 AeroGlass Hero",
+  "name": "ArMa42 Flight V3.2.2 AeroGlass Hero",
   "short_name": "ArMa42",
-  "description": "Refined V2.2-inspired visual design with restored imagery and full calendar navigation",
+  "description": "A400M hero home without secondary Flight Operations and Active Flight tiles",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
