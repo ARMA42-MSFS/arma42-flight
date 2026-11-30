@@ -1,7 +1,7 @@
 {
-  "name": "ArMa42 Flight V3.0.4",
+  "name": "ArMa42 Flight V3.0.5",
   "short_name": "ArMa42",
-  "description": "Restored flight execution and landing rating workflow",
+  "description": "Flight phases: Preparation, Takeoff, Landing and landing rating",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
