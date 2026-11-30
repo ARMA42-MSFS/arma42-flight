@@ -1,7 +1,7 @@
 {
-  "name": "ArMa42 Flight V4.0 Mission Control",
+  "name": "ArMa42 Flight V4.0.2 Mission Control 3D",
   "short_name": "ArMa42",
-  "description": "Complete Mission Control redesign with matte 3D panels",
+  "description": "Mission Control with stronger dimensional 3D panels and controls",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
