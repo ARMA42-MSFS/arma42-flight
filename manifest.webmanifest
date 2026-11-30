@@ -1,6 +1,7 @@
 {
-  "name": "ArMa42 Flight",
+  "name": "ArMa42 Flight V3.0.1",
   "short_name": "ArMa42",
+  "description": "Career Operations V3.0.1 with corrected SimBrief 2.0 import",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
