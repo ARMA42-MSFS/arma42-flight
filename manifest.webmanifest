@@ -1,7 +1,7 @@
 {
-  "name": "ArMa42 Flight V3.2.2 AeroGlass Hero",
+  "name": "ArMa42 Flight V4.0 Mission Control",
   "short_name": "ArMa42",
-  "description": "A400M hero home without secondary Flight Operations and Active Flight tiles",
+  "description": "Complete Mission Control redesign with matte 3D panels",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
