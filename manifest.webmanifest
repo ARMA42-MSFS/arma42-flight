@@ -1,7 +1,7 @@
 {
-  "name": "ArMa42 Flight V4.2.1 Luftwaffe Blue",
+  "name": "ArMa42 Flight V4.3 Debrief & Milestones",
   "short_name": "ArMa42",
-  "description": "Luftwaffe blue and ice-cyan accent theme",
+  "description": "Flight Debrief 2.0 and Service Milestones",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
