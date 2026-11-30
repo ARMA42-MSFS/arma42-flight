@@ -1,7 +1,7 @@
 {
-  "name": "ArMa42 Flight V3.0.2",
+  "name": "ArMa42 Flight V3.0.4",
   "short_name": "ArMa42",
-  "description": "V3.0.2 with direct SimBrief Pilot ID/Alias import and refined career/profile UX",
+  "description": "Restored flight execution and landing rating workflow",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
