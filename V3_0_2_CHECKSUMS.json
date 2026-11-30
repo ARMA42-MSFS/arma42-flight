@@ -1,0 +1,30 @@
+{
+  "index.html": {
+    "sha256": "457265ecd4d590a431cabe7cbfc821a02985a688274264705bfbaa239dd57614",
+    "bytes": 30881
+  },
+  "sw.js": {
+    "sha256": "fec71b4ca73d4bfcf6b97dbe8be275c8585de7cb04c7d0b44a835d117ed080a3",
+    "bytes": 756
+  },
+  "manifest.webmanifest": {
+    "sha256": "ca295d5a7f8e546708c5a6713cc035f6804714039455380a06fb69002075bb09",
+    "bytes": 606
+  },
+  "arma42_hero.png": {
+    "sha256": "3fb5e812cdd6f1cf9726c922800a25b65928e38029a7b5f19e40579c63971c21",
+    "bytes": 2688641
+  },
+  "icon-192.png": {
+    "sha256": "3190c78800ef64cbf9c5373fe8317b5bd653886850c34d9099cb2314ab07b7ed",
+    "bytes": 76750
+  },
+  "icon-512.png": {
+    "sha256": "76e4cc4b4fb831e854ac668e687ba494bf058751df6fa510e98fce304b036d40",
+    "bytes": 436809
+  },
+  "README_V3_0_2.md": {
+    "sha256": "6254a388b32c1e919eb12c4e3d5009677f86996fda0a68ea67b41168d1ef480e",
+    "bytes": 147
+  }
+}
