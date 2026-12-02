@@ -1,54 +1,15 @@
 {
-  "index.html": {
-    "sha256": "8cdcd5a4082622d6df857443e64d5ec91ba4094e10f51d2016dd57726e89fda0",
-    "bytes": 121250
-  },
-  "sw.js": {
-    "sha256": "67cf7d164dcd64b0a4444cb824eb4cbe1a784c38bfe3eafbb1f33b0c2936789c",
-    "bytes": 842
-  },
-  "manifest.webmanifest": {
-    "sha256": "0668e46f94209981319494a31dd28110c2bb0c88f0a0c3d590abdfb0235c9f40",
-    "bytes": 541
-  },
-  "arma42_hero.png": {
-    "sha256": "3fb5e812cdd6f1cf9726c922800a25b65928e38029a7b5f19e40579c63971c21",
-    "bytes": 2688641
-  },
-  "bg_active.jpg": {
-    "sha256": "86e86c2df81ef3b2482619bb632242d435a362f3bd71d7c63bac0322cbd7806d",
-    "bytes": 76639
-  },
-  "bg_career.jpg": {
-    "sha256": "6454081e91fa07f75e2beb7b8089829491f9190bc321e85df5c6663d36905628",
-    "bytes": 74672
-  },
-  "bg_log.jpg": {
-    "sha256": "0caa082b8014a9cb3fa88fd20a6b270548e5ba50e7b4b93e018451c60c655d7a",
-    "bytes": 82260
-  },
-  "bg_plan.jpg": {
-    "sha256": "d88c52f84888ea39cb60d7b4363e1edd1e18bf42df2c9233ae03446356a4bef1",
-    "bytes": 89077
-  },
-  "bg_settings.jpg": {
-    "sha256": "1f1f54e213b6b60acd480f379c7c7f8e5db966778562a26fe8cf0aee4b84fae2",
-    "bytes": 67973
-  },
-  "bg_stats.jpg": {
-    "sha256": "b04e54d3798b0a05ac1125437fea25bb16564643d825831cff4979e4e7133652",
-    "bytes": 84567
-  },
-  "icon-192.png": {
-    "sha256": "3190c78800ef64cbf9c5373fe8317b5bd653886850c34d9099cb2314ab07b7ed",
-    "bytes": 76750
-  },
-  "icon-512.png": {
-    "sha256": "76e4cc4b4fb831e854ac668e687ba494bf058751df6fa510e98fce304b036d40",
-    "bytes": 436809
-  },
-  "README_V4_4_4_FINAL.md": {
-    "sha256": "d7df2ffb0a6bbd49d7783a59fa65011aee318bddefdd54d6fe87d875c891af10",
-    "bytes": 173
-  }
+  "index.html": "3f9a45b472a56531c0af25b2b99616f3157f621aaacde765daead2065f9bda7d",
+  "sw.js": "67cf7d164dcd64b0a4444cb824eb4cbe1a784c38bfe3eafbb1f33b0c2936789c",
+  "manifest.webmanifest": "0668e46f94209981319494a31dd28110c2bb0c88f0a0c3d590abdfb0235c9f40",
+  "arma42_hero.png": "3fb5e812cdd6f1cf9726c922800a25b65928e38029a7b5f19e40579c63971c21",
+  "bg_active.jpg": "86e86c2df81ef3b2482619bb632242d435a362f3bd71d7c63bac0322cbd7806d",
+  "bg_career.jpg": "6454081e91fa07f75e2beb7b8089829491f9190bc321e85df5c6663d36905628",
+  "bg_log.jpg": "0caa082b8014a9cb3fa88fd20a6b270548e5ba50e7b4b93e018451c60c655d7a",
+  "bg_plan.jpg": "d88c52f84888ea39cb60d7b4363e1edd1e18bf42df2c9233ae03446356a4bef1",
+  "bg_settings.jpg": "1f1f54e213b6b60acd480f379c7c7f8e5db966778562a26fe8cf0aee4b84fae2",
+  "bg_stats.jpg": "b04e54d3798b0a05ac1125437fea25bb16564643d825831cff4979e4e7133652",
+  "icon-192.png": "3190c78800ef64cbf9c5373fe8317b5bd653886850c34d9099cb2314ab07b7ed",
+  "icon-512.png": "76e4cc4b4fb831e854ac668e687ba494bf058751df6fa510e98fce304b036d40",
+  "README_V4_4_4_FINAL.md": "d75bb104ad7ca5d856b8cb2dfef5189f03d0dce5ac70fd8ac1aea1607afb19b9"
 }
