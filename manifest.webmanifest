@@ -1,6 +1,7 @@
 {
-  "name": "ArMa42 Flight V4.4.4 FINAL",
+  "name": "ArMa42 Flight V4.6.1 FINAL",
   "short_name": "ArMa42",
+  "description": "Stability Final",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -19,6 +20,5 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ],
-  "description": "ArMa42 Flight V4.4.4 FINAL stable release"
+  ]
 }
